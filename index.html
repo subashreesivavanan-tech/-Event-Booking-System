@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Booking System</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <header>
+        <h1>🎉 Event Booking System</h1>
+
+        <input
+            type="text"
+            id="search"
+            placeholder="Search events..."
+        >
+    </header>
+
+    <!-- Event Cards -->
+    <section class="container" id="eventContainer">
+
+        <!-- Event 1 -->
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1501386761578-eac5c94b800a?w=600" alt="Music Concert">
+
+            <h2>Music Concert</h2>
+
+            <p>📅 20 July 2026</p>
+
+            <p>📍 Chennai</p>
+
+            <p class="price">₹500</p>
+
+            <button onclick="bookEvent('Music Concert',500)">
+                Book Now
+            </button>
+        </div>
+
+        <!-- Event 2 -->
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1511578314322-379afb476865?w=600" alt="Tech Conference">
+
+            <h2>Tech Conference</h2>
+
+            <p>📅 25 July 2026</p>
+
+            <p>📍 Bangalore</p>
+
+            <p class="price">₹800</p>
+
+            <button onclick="bookEvent('Tech Conference',800)">
+                Book Now
+            </button>
+        </div>
+
+        <!-- Event 3 -->
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?w=600" alt="Food Festival">
+
+            <h2>Food Festival</h2>
+
+            <p>📅 30 July 2026</p>
+
+            <p>📍 Hyderabad</p>
+
+            <p class="price">₹300</p>
+
+            <button onclick="bookEvent('Food Festival',300)">
+                Book Now
+            </button>
+        </div>
+
+    </section>
+
+    <!-- Booking Form -->
+    <div id="bookingModal" class="modal">
+
+        <div class="modal-content">
+
+            <span class="close" onclick="closeModal()">&times;</span>
+
+            <h2>Book Event</h2>
+
+            <form id="bookingForm">
+
+                <input
+                    type="text"
+                    id="name"
+                    placeholder="Enter Your Name"
+                    required
+                >
+
+                <input
+                    type="tel"
+                    id="phone"
+                    placeholder="Phone Number"
+                    required
+                >
+
+                <input
+                    type="number"
+                    id="tickets"
+                    placeholder="Number of Tickets"
+                    min="1"
+                    required
+                >
+
+                <button type="submit">
+                    Confirm Booking
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+    <!-- Booking History -->
+    <section class="history">
+
+        <h2>📜 My Bookings</h2>
+
+        <div id="bookingList">
+
+            <p>No bookings yet.</p>
+
+        </div>
+
+    </section>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
